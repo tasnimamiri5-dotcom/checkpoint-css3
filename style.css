@@ -1,0 +1,50 @@
+body{
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #ddea86;
+            
+        }
+     h1{
+        color: red;
+        text-align: center;
+    }
+    p{
+        margin: 200px auto;
+        text-align: center;
+    }
+
+    h3{
+        color: blue;
+        text-align: center;
+        background-color: #ddea86;
+    }
+    .dog{
+       text-align: center;
+        background-color: #ddea86;
+        /* box-shadow: 10px 10px 10px #8042ba; */
+        border-radius: 10px;
+    }
+    #ligne{
+        text-align: center;
+        background-color: #ddea86;
+        border-radius: 10px;
+        margin: 200px auto;
+        
+    }
+    .box1{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+}
+.box2{
+    display: none;
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    margin-top: 20px;
+}
+.box3{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    margin-top: 20px;
+}
